@@ -1,0 +1,120 @@
+{
+  "builder_name": "parquet",
+  "citation": "",
+  "config_name": "default",
+  "dataset_name": "fer2013-enhanced",
+  "dataset_size": 393606635,
+  "description": "",
+  "download_size": 244362591,
+  "features": {
+    "sample_id": {
+      "dtype": "string",
+      "_type": "Value"
+    },
+    "image": {
+      "shape": [
+        48,
+        48
+      ],
+      "dtype": "uint8",
+      "_type": "Array2D"
+    },
+    "emotion": {
+      "names": [
+        "angry",
+        "disgust",
+        "fear",
+        "happy",
+        "sad",
+        "surprise",
+        "neutral"
+      ],
+      "_type": "ClassLabel"
+    },
+    "emotion_name": {
+      "dtype": "string",
+      "_type": "Value"
+    },
+    "pixels": {
+      "dtype": "string",
+      "_type": "Value"
+    },
+    "usage": {
+      "dtype": "string",
+      "_type": "Value"
+    },
+    "quality_score": {
+      "dtype": "float32",
+      "_type": "Value"
+    },
+    "brightness": {
+      "dtype": "float32",
+      "_type": "Value"
+    },
+    "contrast": {
+      "dtype": "float32",
+      "_type": "Value"
+    },
+    "sample_weight": {
+      "dtype": "float32",
+      "_type": "Value"
+    },
+    "pixel_mean": {
+      "dtype": "float32",
+      "_type": "Value"
+    },
+    "pixel_std": {
+      "dtype": "float32",
+      "_type": "Value"
+    },
+    "pixel_min": {
+      "dtype": "uint8",
+      "_type": "Value"
+    },
+    "pixel_max": {
+      "dtype": "uint8",
+      "_type": "Value"
+    },
+    "edge_score": {
+      "dtype": "float32",
+      "_type": "Value"
+    },
+    "focus_score": {
+      "dtype": "float32",
+      "_type": "Value"
+    },
+    "brightness_score": {
+      "dtype": "float32",
+      "_type": "Value"
+    }
+  },
+  "homepage": "",
+  "license": "",
+  "size_in_bytes": 637969226,
+  "splits": {
+    "train": {
+      "name": "train",
+      "num_bytes": 275501546,
+      "num_examples": 25117,
+      "dataset_name": "fer2013-enhanced"
+    },
+    "validation": {
+      "name": "validation",
+      "num_bytes": 58995147,
+      "num_examples": 5380,
+      "dataset_name": "fer2013-enhanced"
+    },
+    "test": {
+      "name": "test",
+      "num_bytes": 59109942,
+      "num_examples": 5390,
+      "dataset_name": "fer2013-enhanced"
+    }
+  },
+  "version": {
+    "version_str": "0.0.0",
+    "major": 0,
+    "minor": 0,
+    "patch": 0
+  }
+}
