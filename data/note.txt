@@ -1,0 +1,1 @@
+The dataset is in Arrow format, and GitHub doesn't allow files larger than 25 MB to be pushed. So, run the code in VS Code to download the dataset directly instead of pushing it to GitHub.
