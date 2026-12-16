@@ -1,0 +1,11 @@
+# Environment & Secrets
+.env
+.env.*
+!.env.example
+
+# Vercel & Cache
+.vercel/
+
+# OS files
+.DS_Store
+Thumbs.db
