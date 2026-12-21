@@ -2,6 +2,7 @@
 
 **Bridging communication through Artificial Intelligence, Computer Vision, and Accessibility.**
 
+ **Live Demo:** [https://signbridgeai.varshaa.tech/](https://signbridgeai.varshaa.tech/)
 
 ## Overview
 
