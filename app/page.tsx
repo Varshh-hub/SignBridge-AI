@@ -3,7 +3,6 @@
 import { useState, useEffect, useMemo } from 'react'
 import { AnimatedThemeToggler } from '@/components/ui/animated-theme-toggler'
 import { ScrollTextTrain } from '@/components/scroll-text-train'
-import { WaveDivider } from '@/components/wave-divider'
 import { PageLoader } from '@/components/page-loader'
 import { confetti } from '@/components/magicui/confetti'
 import {
@@ -1452,8 +1451,6 @@ export default function Page() {
         </div>
       </section>
 
-      <WaveDivider variant="to-surface" direction="left" speed={11} phaseOffset={0} />
-
       {/* --- ABOUT SECTION --- */}
       <section id="about" className="relative z-10 pt-12 pb-20 md:pt-16 md:pb-28 px-4 md:px-8 bg-[var(--bg-section-surface)]">
         {/* Kinetic Scroll Text Train */}
@@ -1534,8 +1531,6 @@ export default function Page() {
         </div>
       </section>
 
-      <WaveDivider variant="from-surface" direction="right" speed={13} phaseOffset={-2.5} />
-
       {/* --- SKILLS SECTION (Interactive Filter & Search) --- */}
       <section id="skills" className="relative z-10 pt-12 pb-20 md:pt-16 md:pb-28 px-4 md:px-8">
         {/* Kinetic Scroll Text Train */}
@@ -1615,8 +1610,6 @@ export default function Page() {
           </div>
         </div>
       </section>
-
-      <WaveDivider variant="to-surface" direction="left" speed={10} phaseOffset={-4.2} />
 
       {/* --- EDUCATION & TIMELINE --- */}
       <section id="education" className="relative z-10 pt-12 pb-20 md:pt-16 md:pb-28 px-4 md:px-8 bg-[var(--bg-section-surface)]">
@@ -1733,8 +1726,6 @@ export default function Page() {
           </div>
         </div>
       </section>
-
-      <WaveDivider variant="from-surface" direction="right" speed={14} phaseOffset={-1.8} />
 
       {/* --- PROJECTS SECTION --- */}
       <section id="projects" className="relative z-10 pt-12 pb-20 md:pt-16 md:pb-28 px-4 md:px-8">
@@ -1891,8 +1882,6 @@ export default function Page() {
         </div>
       </section>
 
-      <WaveDivider variant="to-surface" direction="left" speed={12} phaseOffset={-5.5} />
-
       {/* --- CERTIFICATIONS & DISTINCTIONS --- */}
       <section id="certificates" className="relative z-10 pt-12 pb-16 md:pt-14 md:pb-20 px-4 md:px-8 bg-[var(--bg-section-surface)]">
         {/* Kinetic Scroll Text Train */}
@@ -2007,8 +1996,6 @@ export default function Page() {
           </div>
         </div>
       </section>
-
-      <WaveDivider variant="from-surface" direction="right" speed={11.5} phaseOffset={-3.1} />
 
       {/* --- CONTACT SECTION (Fixed Form & Functional Mailto) --- */}
       <section id="contact" className="relative z-10 pt-12 pb-20 md:pt-16 md:pb-28 px-4 md:px-8">
