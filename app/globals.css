@@ -606,61 +606,6 @@ section[id] {
   animation-play-state: paused;
 }
 
-/* Section Divider & Footer Wave Animations (Multi-Layer Seamless Liquid Motion) */
-@keyframes waveTrackLeft {
-  0% {
-    transform: translate3d(0, 0, 0);
-  }
-  100% {
-    transform: translate3d(-50%, 0, 0);
-  }
-}
-
-@keyframes waveTrackRight {
-  0% {
-    transform: translate3d(-50%, 0, 0);
-  }
-  100% {
-    transform: translate3d(0, 0, 0);
-  }
-}
-
-@keyframes waveBob {
-  0%, 100% {
-    transform: translate3d(0, -2.5px, 0);
-  }
-  50% {
-    transform: translate3d(0, 2.5px, 0);
-  }
-}
-
-@keyframes waveBobReverse {
-  0%, 100% {
-    transform: translate3d(0, 2px, 0);
-  }
-  50% {
-    transform: translate3d(0, -2px, 0);
-  }
-}
-
-.animate-wave-track-left {
-  animation: waveTrackLeft 11s linear infinite;
-}
-
-.animate-wave-track-right {
-  animation: waveTrackRight 11s linear infinite;
-}
-
-.animate-wave-bob {
-  animation: waveBob 5.8s ease-in-out infinite;
-  will-change: transform;
-}
-
-.animate-wave-bob-reverse {
-  animation: waveBobReverse 6.6s ease-in-out infinite;
-  will-change: transform;
-}
-
 .fullstop-round {
   display: inline-block;
   width: 0.16em;
